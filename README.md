@@ -4,7 +4,12 @@
 
 <h2><a href="https://arxiv.org/pdf/2505.24869">SiLVR : A Simple Language-based Video Reasoning Framework</a></h2>
 
-[Ce Zhang](https://ceezh.github.io/)\*, [Yan-Bo Lin](https://genjib.github.io/)\*, [Ziyang Wang](https://ziyangw2000.github.io/), [Mohit Bansal](https://www.cs.unc.edu/~mbansal/), [Gedas Bertasius](https://www.gedasbertasius.com/)
+[Ce Zhang](https://ceezh.github.io/), [Yan-Bo Lin](https://genjib.github.io/), [Ziyang Wang](https://ziyangw2000.github.io/), [Mohit Bansal](https://www.cs.unc.edu/~mbansal/), [Gedas Bertasius](https://www.gedasbertasius.com/)
+<p align="center">
+        Accepted by <b>TMLR</b> (01/2026) 
+<br>
+
+</p>
 <p align="center">
         &nbsp&nbsp <a href="https://arxiv.org/pdf/2505.24869">Paper</a> &nbsp&nbsp | 
         &nbsp&nbsp  <a href="https://sites.google.com/cs.unc.edu/silvr">Project Page</a> &nbsp&nbsp
@@ -18,6 +23,7 @@
 
 
 ## Updates
+- [01/18/2026] SiLVR is accpted to **TMLR**.
 - [05/28/2025] Code Release. 
 
 
@@ -139,10 +145,14 @@ By default, we use API services for LLM inference. If you want to use local LLMs
 If our work is useful to your research, please consider citing it.
 
 ```BibTeX
-@article{zhang2025silvr,
-  title={SiLVR: A Simple Language-based Video Reasoning Framework},
-  author={Zhang, Ce and Lin, Yan-Bo and Wang, Ziyang and Bansal, Mohit and Bertasius, Gedas},
-  year={2025},
-  journal={arXiv preprint arXiv:2505.24869},
+@article{
+zhang2026silvr,
+title={Si{LVR}: A Simple Language-based Video Reasoning Framework},
+author={Ce Zhang and Yan-Bo Lin and Ziyang Wang and Mohit Bansal and Gedas Bertasius},
+journal={Transactions on Machine Learning Research},
+issn={2835-8856},
+year={2026},
+url={https://openreview.net/forum?id=mQZbh9Zlbw},
+note={}
 }
 ```
